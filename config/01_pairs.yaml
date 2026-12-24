@@ -1,0 +1,59 @@
+inputs:
+  assembly_summary: "data/raw/ncbi/assembly_summary_genbank.txt"
+  version_history_jsonl: "data/raw/ncbi/output_summary.jsonl"
+  taxonomy_dir: "data/raw/ncbi/taxonomy"
+  local_fasta_cache: ""
+
+filtering:
+  good_assembly_levels:
+    - "Complete Genome"
+    - "Chromosome"
+  bad_assembly_levels:
+    - "Contig"
+    - "Scaffold"
+  reference_version_status: "latest"
+  max_good_contigs: 10
+  require_bad_draft_level: true
+  min_bad_contigs: 11
+  min_bad_scaffolds: 11
+  length_ratio_min: 0.85
+  length_ratio_max: 1.15
+  target_domain: "Bacteria"
+  require_concrete_isolate: true
+  exclude_metagenome_derived: true
+  include_all_taxid_ranks: true
+  min_clean_same_species_refs: 20
+  min_clean_diff_named_species_refs: 20
+  exclude_sp_unclassified: true
+  exclude_draft_and_gt_bioprojects: true
+  min_draft_gt_ani: 99.0
+
+selection:
+  selection_mode: "one_per_class"  # locked protocol yields 13 Classes / 9 Phyla
+  class_overrides:
+    Mycoplasmatota: "Mollicutes"
+  fallback_top_n: 10
+
+datasets:
+  max_retries: 3
+  retry_backoff_s: 10
+  timeout_s: 600
+  use_dehydrated_fallback: true
+
+legacy_10_cohort:
+  Bifidobacterium: "GCA_004919065"
+  Campylobacter: "GCA_024620645"
+  Klebsiella: "GCA_001316565"
+  Lacticaseibacillus: "GCA_002901165"
+  Lactiplantibacillus: "GCA_018588615"
+  Mycobacterium: "GCA_003122745"
+  Photobacterium: "GCA_001708035"
+  Pseudomonas: "GCA_000271985"
+  Salmonella: "GCA_000272795"
+  Xylella: "GCA_003515915"
+
+outputs:
+  results_dir: "results/01_pair_discovery"
+  figures_dir: "results/figures"
+  targets_dir: "data/targets"
+  logs_dir: "logs/01_pair_discovery"

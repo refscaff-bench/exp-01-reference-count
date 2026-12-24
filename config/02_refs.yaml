@@ -1,0 +1,41 @@
+inputs:
+  verified_targets: "results/01_pair_discovery/verified_13_targets.tsv"
+  contrasting_pairs: "results/01_pair_discovery/bacterial_contrasting_pairs.tsv"
+  assembly_summary: "data/raw/ncbi/assembly_summary_genbank.txt"
+  gt_dir: "data/targets/ground_truth"
+  local_fasta_cache: ""
+
+filtering:
+  good_assembly_levels:
+    - "Complete Genome"
+    - "Chromosome"
+  reference_version_status: "latest"
+  min_ref_contigs: 1
+  max_ref_contigs: 10
+  ref_len_ratio_min: 0.70
+  ref_len_ratio_max: 1.30
+  exclude_refseq_keywords:
+    - "metagenome"
+    - "contaminated"
+
+sampling:
+  selection_policy: "pure_metadata_random"
+  panel_size: 20
+  nested_tiers: [5, 10, 15, 20]
+  random_seed: 42
+  queue_size: 40
+  report_ani_threshold: 99.0
+  skani_mode: "post_hoc_report_only"
+
+runtime:
+  skani_threads: 4
+  datasets_max_retries: 3
+  datasets_retry_backoff_s: 8
+  rehydrate_max_workers: 8
+
+outputs:
+  results_dir: "results/02_reference_selection"
+  figures_dir: "results/figures"
+  staging_dir: "data/references/staging"
+  panels_dir: "data/references/panels"
+  logs_dir: "logs/02_reference_selection"

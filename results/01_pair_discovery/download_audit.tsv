@@ -1,0 +1,71 @@
+class_name	fallback_rank	role	accession	method	attempt	status	message	fasta_seqs	fasta_bp	meta_seqs	meta_bp	ani
+Actinomycetes	1	draft	GCA_000934325.1	reused_staged	1	OK	reused already-staged FASTA					
+Actinomycetes	1	gt	GCA_000934325.3	reused_staged	1	OK	reused already-staged FASTA					
+Actinomycetes	1	draft_verify	GCA_000934325.1	downloaded	1	WARN	Scaffold-level: FASTA=36 matches number_of_scaffolds=36 (number_of_contigs=98; +62 gap-joined)	36	4370360	36	4370360	
+Actinomycetes	1	gt_verify	GCA_000934325.3	downloaded	1	OK	ok	1	4347648	1	4347648	
+Actinomycetes	1	skani	GCA_000934325	skani	1	OK	AF_draft=99.48%, AF_gt=100.00%	36	4370360	1	4347648	99.9900
+Alphaproteobacteria	1	draft	GCA_052976585.1	reused_staged	1	OK	reused already-staged FASTA					
+Alphaproteobacteria	1	gt	GCA_052976585.2	reused_staged	1	OK	reused already-staged FASTA					
+Alphaproteobacteria	1	draft_verify	GCA_052976585.1	downloaded	1	OK	ok	23	3274579	23	3274579	
+Alphaproteobacteria	1	gt_verify	GCA_052976585.2	downloaded	1	OK	ok	2	3266249	2	3266249	
+Alphaproteobacteria	1	skani	GCA_052976585	skani	1	OK	AF_draft=99.04%, AF_gt=99.30%	23	3274579	2	3266249	99.9900
+Bacilli	1	draft	GCA_030342405.1	reused_staged	1	OK	reused already-staged FASTA					
+Bacilli	1	gt	GCA_030342405.2	reused_staged	1	OK	reused already-staged FASTA					
+Bacilli	1	draft_verify	GCA_030342405.1	downloaded	1	OK	ok	25	2789105	25	2789105	
+Bacilli	1	gt_verify	GCA_030342405.2	downloaded	1	OK	ok	2	2815312	2	2815312	
+Bacilli	1	skani	GCA_030342405	skani	1	OK	AF_draft=99.90%, AF_gt=98.97%	25	2789105	2	2815312	100.0000
+Bacteroidia	1	draft	GCA_000710375.1	datasets	3	FAIL	dehydrated rehydrate produced no .fna					
+Bacteroidia	2	draft	GCA_000724665.1	reused_staged	1	OK	reused already-staged FASTA					
+Bacteroidia	2	gt	GCA_000724665.3	reused_staged	1	OK	reused already-staged FASTA					
+Bacteroidia	2	draft_verify	GCA_000724665.1	downloaded	1	WARN	Scaffold-level: FASTA=241 matches number_of_scaffolds=241 (number_of_contigs=274; +33 gap-joined)	241	5057313	241	5057313	
+Bacteroidia	2	gt_verify	GCA_000724665.3	downloaded	1	OK	ok	4	5316784	4	5316784	
+Bacteroidia	2	skani	GCA_000724665	skani	1	OK	AF_draft=99.99%, AF_gt=94.89%	241	5057313	4	5316784	100.0000
+Betaproteobacteria	1	draft	GCA_000193595.1	datasets	3	FAIL	dehydrated rehydrate produced no .fna					
+Betaproteobacteria	2	draft	GCA_050359825.1	reused_staged	1	OK	reused already-staged FASTA					
+Betaproteobacteria	2	gt	GCA_050359825.2	reused_staged	1	OK	reused already-staged FASTA					
+Betaproteobacteria	2	draft_verify	GCA_050359825.1	downloaded	1	OK	ok	314	3827353	314	3827353	
+Betaproteobacteria	2	gt_verify	GCA_050359825.2	downloaded	1	OK	ok	1	4107748	1	4107748	
+Betaproteobacteria	2	skani	GCA_050359825	skani	1	OK	AF_draft=99.26%, AF_gt=92.39%	314	3827353	1	4107748	99.9700
+Chlamydiia	1	draft	GCA_002844715.1	datasets	1	OK	ok					
+Chlamydiia	1	gt	GCA_002844715.2	datasets	1	OK	ok					
+Chlamydiia	1	draft_verify	GCA_002844715.1	downloaded	1	OK	ok	17	1164452	17	1164452	
+Chlamydiia	1	gt_verify	GCA_002844715.2	downloaded	1	OK	ok	2	1174195	2	1174195	
+Chlamydiia	1	skani	GCA_002844715	skani	1	OK	AF_draft=100.00%, AF_gt=99.17%	17	1164452	2	1174195	100.0000
+Clostridia	1	draft	GCA_020819895.1	reused_staged	1	OK	reused already-staged FASTA					
+Clostridia	1	gt	GCA_020819895.2	reused_staged	1	OK	reused already-staged FASTA					
+Clostridia	1	draft_verify	GCA_020819895.1	downloaded	1	OK	ok	69	3267280	69	3267280	
+Clostridia	1	gt_verify	GCA_020819895.2	downloaded	1	OK	ok	2	3334396	2	3334396	
+Clostridia	1	skani	GCA_020819895	skani	1	OK	AF_draft=99.84%, AF_gt=97.83%	69	3267280	2	3334396	99.9900
+Epsilonproteobacteria	1	draft	GCA_004946565.1	datasets	3	FAIL	dehydrated rehydrate produced no .fna					
+Epsilonproteobacteria	2	draft	GCA_005316665.1	reused_staged	1	OK	reused already-staged FASTA					
+Epsilonproteobacteria	2	gt	GCA_005316665.2	reused_staged	1	OK	reused already-staged FASTA					
+Epsilonproteobacteria	2	draft_verify	GCA_005316665.1	downloaded	1	OK	ok	34	1702084	34	1702084	
+Epsilonproteobacteria	2	gt_verify	GCA_005316665.2	downloaded	1	OK	ok	2	1698390	2	1698390	
+Epsilonproteobacteria	2	skani	GCA_005316665	skani	1	OK	AF_draft=98.49%, AF_gt=98.68%	34	1702084	2	1698390	99.9900
+Flavobacteriia	1	draft	GCA_927611525.1	datasets	3	FAIL	dehydrated rehydrate produced no .fna					
+Flavobacteriia	2	draft	GCA_023092945.1	datasets	3	FAIL	dehydrated rehydrate produced no .fna					
+Flavobacteriia	3	draft	GCA_031101875.1	reused_staged	1	OK	reused already-staged FASTA					
+Flavobacteriia	3	gt	GCA_031101875.3	reused_staged	1	OK	reused already-staged FASTA					
+Flavobacteriia	3	draft_verify	GCA_031101875.1	downloaded	1	OK	ok	24	4301654	24	4301654	
+Flavobacteriia	3	gt_verify	GCA_031101875.3	downloaded	1	OK	ok	1	4142802	1	4142802	
+Flavobacteriia	3	skani	GCA_031101875	skani	1	OK	AF_draft=95.77%, AF_gt=99.44%	24	4301654	1	4142802	100.0000
+Fusobacteriia	1	draft	GCA_000158275.1	reused_staged	1	OK	reused already-staged FASTA					
+Fusobacteriia	1	gt	GCA_000158275.2	reused_staged	1	OK	reused already-staged FASTA					
+Fusobacteriia	1	draft_verify	GCA_000158275.1	downloaded	1	WARN	Scaffold-level: FASTA=18 matches number_of_scaffolds=18 (number_of_contigs=95; +77 gap-joined)	18	2510873	18	2510873	
+Fusobacteriia	1	gt_verify	GCA_000158275.2	downloaded	1	OK	ok	2	2514029	2	2514029	
+Fusobacteriia	1	skani	GCA_000158275	skani	1	OK	AF_draft=98.91%, AF_gt=98.79%	18	2510873	2	2514029	100.0000
+Gammaproteobacteria	1	draft	GCA_018499805.1	reused_staged	1	OK	reused already-staged FASTA					
+Gammaproteobacteria	1	gt	GCA_018499805.2	reused_staged	1	OK	reused already-staged FASTA					
+Gammaproteobacteria	1	draft_verify	GCA_018499805.1	downloaded	1	OK	ok	148	4944960	148	4944960	
+Gammaproteobacteria	1	gt_verify	GCA_018499805.2	downloaded	1	OK	ok	2	5014976	2	5014976	
+Gammaproteobacteria	1	skani	GCA_018499805	skani	1	OK	AF_draft=99.86%, AF_gt=98.26%	148	4944960	2	5014976	99.9900
+Leptospiria	1	draft	GCA_002370075.1	reused_staged	1	OK	reused already-staged FASTA					
+Leptospiria	1	gt	GCA_002370075.2	reused_staged	1	OK	reused already-staged FASTA					
+Leptospiria	1	draft_verify	GCA_002370075.1	downloaded	1	OK	ok	83	4908744	83	4908744	
+Leptospiria	1	gt_verify	GCA_002370075.2	downloaded	1	OK	ok	5	5055615	5	5055615	
+Leptospiria	1	skani	GCA_002370075	skani	1	OK	AF_draft=99.98%, AF_gt=97.08%	83	4908744	5	5055615	99.9800
+Mollicutes	1	draft	GCA_009156025.1	reused_staged	1	OK	reused already-staged FASTA					
+Mollicutes	1	gt	GCA_009156025.2	reused_staged	1	OK	reused already-staged FASTA					
+Mollicutes	1	draft_verify	GCA_009156025.1	downloaded	1	WARN	Scaffold-level: FASTA=61 matches number_of_scaffolds=61 (number_of_contigs=66; +5 gap-joined)	61	864642	61	864642	
+Mollicutes	1	gt_verify	GCA_009156025.2	downloaded	1	OK	ok	1	994478	1	994478	
+Mollicutes	1	skani	GCA_009156025	skani	1	OK	AF_draft=100.00%, AF_gt=87.68%	61	864642	1	994478	99.9900

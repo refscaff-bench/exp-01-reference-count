@@ -1,0 +1,16 @@
+step_id	step_label	record_count	unique_species	unique_genera	unique_classes	unique_phyla	pct_of_previous	notes
+01_all_genbank_latest	All GenBank latest assemblies	3569441	170330				100.00	assembly_summary_genbank.txt snapshot; version_status==latest for all records
+02_hq_latest_universe	HQ latest reference universe (Quality=good)	335995	54590	6599			9.41	Complete Genome|Chromosome AND 1<=contigs<=10 (reference pool universe)
+03_multi_version_lineages	Multi-version assembly prefixes (v>=2)	62530	6650	2967			1.75	147,291 version records in output_summary.jsonl; 100% prefix overlap
+04_multi_version_latest_good	Multi-version lineages with good latest (GT)	7876	2116	867			12.60	Latest version satisfies Complete Genome|Chromosome AND 1<=contigs<=10
+05_contrasting_pairs_strict	Strict fragmented-draft pairs (primary Rule 1)	3442	864	356			43.70	Earliest earlier version with Contig|Scaffold AND contigs>=11 AND scaffolds>=11 -> good latest
+05c_contrasting_pairs_latex	Comparison: formal LaTeX Quality rule	4764	1096	442			60.49	Contig|Scaffold OR contigs>=11; delta vs strict=1,322 (bad_level_gt10_contigs_le10_scaffolds=45, bad_level_le10_contigs=939, good_level_gt10_contigs=338)
+06_domain_bacteria	Domain == Bacteria (GT TaxID anchored)	3414	840	335	39	24	99.19	Retired TaxIDs remapped via merged.dmp; taxonomy resolved on latest (GT) TaxID
+07_length_parity_qc	Length-parity QC (0.85 <= draft/gt <= 1.15)	3373	815	329	38	23	98.80	Excluded 41 artifact/mismatch pairs; incl. plasmid-swap GCA_964259535 (2,510,502 bp -> 36,687 bp, ratio=68.43)
+08_concrete_isolate_non_mag	Concrete isolate metadata & non-metagenome (all ranks)	3369	812	328	37	22	99.88	infraspecific_name!='na' OR isolate!='na'; excluded_from_refseq without 'metagenome'
+08c1_cmp_rank_not_species	Comparison: legacy rank != species filter	821	198	132	25	15	24.34	Diagnostic only (drops post-2014 species-rank isolate submissions)
+08c2_cmp_rank_infraspecies	Comparison: legacy rank <= strain (infraspecies)	821	198	132	25	15	24.34	Diagnostic only (strain, subspecies, no rank below species, etc.)
+09_exp01_same_species_pool_ge20	exp-01 clean same-species HQ pool >= 20	2584	173	82	13	9	76.70	Excludes target prefix, gbrs_paired_asm, draft+GT bioprojects and biosamples
+10_exp02_dual_eligible	Dual-eligible: exp-02 diff named-species pool >= 20	1950	156	65	13	9	75.46	Same genus, different named species (excl. sp./spp./uncultured/unclassified/metagenome); protocol yields 65 genera / 13 Classes / 9 Phyla
+11_eligible_bacterial_classes	Eligible bacterial Classes (1 genus per Class)	13	156	65	13	9	20.00	Mycoplasmatota blank class mapped explicitly to Mollicutes; protocol yields 65 genera / 13 Classes / 9 Phyla
+12_selected_13_cohort	Selected 13-Class unified benchmark cohort	13	13	13	13	9	100.00	Top genus by min(max_exp01, max_exp02_named); median draft_contigs pair per species

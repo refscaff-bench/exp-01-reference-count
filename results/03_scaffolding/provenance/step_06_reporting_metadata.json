@@ -1,0 +1,53 @@
+{
+  "step": {
+    "number": 6,
+    "name": "reporting",
+    "display_name": "Metrics, Provenance & Reporting",
+    "started_at": "2026-12-24T12:08:02.621355+00:00",
+    "finished_at": "2026-12-24T12:08:02.623408+00:00",
+    "duration_seconds": 0.002,
+    "status": "success"
+  },
+  "environment": {
+    "hostname": "redacted",
+    "working_directory": "/results/work",
+    "python_version": "3.11.15"
+  },
+  "config": {
+    "config_path": "/results/provenance/resolved_config.yaml",
+    "config_sha256": "sha256:62b16400201523a691f3229daadc531d04d5ad2c99fcd4d841afae37ef8b73d0",
+    "manifest_path": "/config/samples.tsv",
+    "manifest_sha256": "sha256:6b5bad12d485340ce8222eaaeb3e9c6632b26d4f67b1b9495ff451ac6cbe3323"
+  },
+  "inputs": {},
+  "parameters": {},
+  "tool_versions": {},
+  "sample_results": {},
+  "outputs": {
+    "files": [
+      {
+        "path": "/results/summary_tables/quast_metrics.tsv",
+        "sha256": "sha256:d8d576b36c4cd40a74e323d625b8d36d1ef4ef76b5092ab935800181cc074008",
+        "size_bytes": 39227
+      },
+      {
+        "path": "/results/summary_tables/quast_metrics.csv",
+        "sha256": "sha256:8b6ec906427c097366da393e8d96fc15dbc36111def2f681bccc8fbdafe585bd",
+        "size_bytes": 39227
+      },
+      {
+        "path": "/results/summary_tables/failure_audit.tsv",
+        "sha256": "sha256:46ade8acb6302127af7741f13533daacfd0486a699a5c7c19bac9c6bab0e25e3",
+        "size_bytes": 92511
+      },
+      {
+        "path": "/results/summary_tables/portal_export.json",
+        "sha256": "sha256:19da6b20e7687f504458d7eb6042cdcf5cbaa102da3f591d8414880683f88822",
+        "size_bytes": 264760
+      }
+    ],
+    "flags": [],
+    "total_files": 4
+  },
+  "summary": {}
+}

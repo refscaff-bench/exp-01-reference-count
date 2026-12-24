@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this software or benchmark dataset, please cite this repository and the archived data record."
+title: "RefScaff-Bench Experiment 01: Same-Species Reference Panel Size Scaling (REF_01 to REF_20)"
+type: software
+version: "1.0.0"
+date-released: "2026-12-24"
+abstract: >-
+  Reproducible benchmark evaluating how reference-guided bacterial genome
+  assembly scaffolding (MeDuSa, Multi-CSAR, and Ragout v2.3) scales across
+  strictly nested, leakage-free same-species reference panels from 1 to 20
+  complete genomes (REF_01 to REF_20) spanning 13 bacterial Classes and 9
+  Phyla inside frozen RefScaff-Bench core-framework v1.0.1.
+authors:
+  - family-names: "Golech"
+    given-names: "Sina Berk"
+    affiliation: "Center for Bioinformatics, Saarland University"
+repository-code: "https://github.com/refscaff-bench/exp-01-reference-count"
+url: "https://refscaff-bench.github.io/projects/exp-01/"
+license: MIT
+keywords:
+  - bioinformatics
+  - genome-assembly
+  - scaffolding
+  - reference-guided-scaffolding
+  - benchmarking
+  - bacterial-genomics
+  - snakemake
+  - reproducibility
+  - provenance

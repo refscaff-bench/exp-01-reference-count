@@ -1,0 +1,336 @@
+{
+  "snapshot_totals": {
+    "total_records": 3569441,
+    "unique_species_taxids": 170330,
+    "hq_latest_records": 335995,
+    "hq_unique_species": 54590,
+    "hq_unique_genera": 6599,
+    "multi_version_prefixes": 62530,
+    "jsonl_total_records": 147291
+  },
+  "version_status_counts": {
+    "latest": 3569441
+  },
+  "version_number_counts": {
+    "1": 3506911,
+    "2": 49300,
+    "3": 3772,
+    "4": 9226,
+    "5": 219,
+    "6": 10,
+    "7": 1,
+    "9": 1,
+    "29": 1
+  },
+  "assembly_level_counts": {
+    "Contig": 2639042,
+    "Scaffold": 566877,
+    "Complete Genome": 316760,
+    "Chromosome": 46762
+  },
+  "quality_2x2_all": {
+    "Complete_or_Chromosome__gt_10": 27527,
+    "Complete_or_Chromosome__le_10": 335995,
+    "Contig_or_Scaffold__gt_10": 3141272,
+    "Contig_or_Scaffold__le_10": 64647
+  },
+  "jsonl_status_counts": {
+    "previous": 82206,
+    "current": 62528,
+    "suppressed": 2557
+  },
+  "jsonl_version_number_counts": {
+    "1": 62018,
+    "2": 62408,
+    "3": 13135,
+    "4": 9458,
+    "5": 232,
+    "6": 13,
+    "7": 3,
+    "8": 2,
+    "9": 2,
+    "10": 1,
+    "11": 1,
+    "12": 1,
+    "13": 1,
+    "14": 1,
+    "15": 1,
+    "16": 1,
+    "17": 1,
+    "18": 1,
+    "19": 1,
+    "20": 1,
+    "21": 1,
+    "22": 1,
+    "23": 1,
+    "24": 1,
+    "25": 1,
+    "26": 1,
+    "27": 1,
+    "28": 1,
+    "29": 1
+  },
+  "groups": {
+    "bacteria": {
+      "records": 3163824,
+      "unique_taxids": 133597,
+      "unique_species_taxids": 104874,
+      "hq_records": 89337,
+      "multi_version_records": 56703
+    },
+    "viral": {
+      "records": 262245,
+      "unique_taxids": 88180,
+      "unique_species_taxids": 35631,
+      "hq_records": 244648,
+      "multi_version_records": 1461
+    },
+    "archaea": {
+      "records": 42153,
+      "unique_taxids": 3730,
+      "unique_species_taxids": 3512,
+      "hq_records": 986,
+      "multi_version_records": 167
+    },
+    "metagenomes": {
+      "records": 27234,
+      "unique_taxids": 137,
+      "unique_species_taxids": 137,
+      "hq_records": 298,
+      "multi_version_records": 41
+    },
+    "fungi": {
+      "records": 25018,
+      "unique_taxids": 8159,
+      "unique_species_taxids": 7240,
+      "hq_records": 494,
+      "multi_version_records": 998
+    },
+    "invertebrate": {
+      "records": 14009,
+      "unique_taxids": 8101,
+      "unique_species_taxids": 7958,
+      "hq_records": 50,
+      "multi_version_records": 977
+    },
+    "other": {
+      "records": 9150,
+      "unique_taxids": 22,
+      "unique_species_taxids": 22,
+      "hq_records": 16,
+      "multi_version_records": 1
+    },
+    "plant": {
+      "records": 9034,
+      "unique_taxids": 3817,
+      "unique_species_taxids": 3663,
+      "hq_records": 102,
+      "multi_version_records": 568
+    },
+    "vertebrate_other": {
+      "records": 8491,
+      "unique_taxids": 5191,
+      "unique_species_taxids": 5123,
+      "hq_records": 4,
+      "multi_version_records": 510
+    },
+    "vertebrate_mammalian": {
+      "records": 5459,
+      "unique_taxids": 1180,
+      "unique_species_taxids": 1078,
+      "hq_records": 22,
+      "multi_version_records": 866
+    },
+    "protozoa": {
+      "records": 2824,
+      "unique_taxids": 1261,
+      "unique_species_taxids": 1092,
+      "hq_records": 38,
+      "multi_version_records": 238
+    }
+  },
+  "contig_distributions": {
+    "all": {
+      "count": 3569441,
+      "quantiles": {
+        "min": 1,
+        "p10": 8,
+        "p25": 35,
+        "p50": 79,
+        "p75": 178,
+        "p90": 366,
+        "p95": 545,
+        "p99": 2019,
+        "max": 19755664
+      },
+      "bins": {
+        "1": 125794,
+        "2-5": 77706,
+        "6-10": 197142,
+        "11-50": 866287,
+        "51-100": 803710,
+        "101-500": 1295731,
+        "501-1000": 131276,
+        "1001-5000": 48123,
+        ">5000": 23672
+      }
+    },
+    "bacteria": {
+      "count": 3163824,
+      "quantiles": {
+        "min": 1,
+        "p10": 24,
+        "p25": 42,
+        "p50": 86,
+        "p75": 181,
+        "p90": 355,
+        "p95": 492,
+        "p99": 1016,
+        "max": 118532
+      },
+      "bins": {
+        "1": 48263,
+        "2-5": 62595,
+        "6-10": 29344,
+        "11-50": 839258,
+        "51-100": 786245,
+        "101-500": 1245565,
+        "501-1000": 119644,
+        "1001-5000": 32477,
+        ">5000": 433
+      }
+    },
+    "by_assembly_level": {
+      "Chromosome": {
+        "count": 46762,
+        "quantiles": {
+          "min": 1,
+          "p10": 2,
+          "p25": 3,
+          "p50": 11,
+          "p75": 143,
+          "p90": 923,
+          "p95": 2305,
+          "p99": 43447,
+          "max": 3696314
+        },
+        "bins": {
+          "1": 3120,
+          "2-5": 13877,
+          "6-10": 6012,
+          "11-50": 7430,
+          "51-100": 3014,
+          "101-500": 6721,
+          "501-1000": 2154,
+          "1001-5000": 3052,
+          ">5000": 1382
+        }
+      },
+      "Complete Genome": {
+        "count": 316760,
+        "quantiles": {
+          "min": 1,
+          "p10": 1,
+          "p25": 1,
+          "p50": 8,
+          "p75": 8,
+          "p90": 8,
+          "p95": 8,
+          "p99": 11,
+          "max": 1512
+        },
+        "bins": {
+          "1": 109558,
+          "2-5": 37072,
+          "6-10": 166356,
+          "11-50": 3748,
+          "51-100": 11,
+          "101-500": 11,
+          "501-1000": 2,
+          "1001-5000": 2,
+          ">5000": 0
+        }
+      },
+      "Contig": {
+        "count": 2639042,
+        "quantiles": {
+          "min": 1,
+          "p10": 26,
+          "p25": 42,
+          "p50": 84,
+          "p75": 172,
+          "p90": 332,
+          "p95": 452,
+          "p99": 1060,
+          "max": 17935728
+        },
+        "bins": {
+          "1": 13108,
+          "2-5": 25370,
+          "6-10": 21548,
+          "11-50": 759515,
+          "51-100": 683430,
+          "101-500": 1032571,
+          "501-1000": 74494,
+          "1001-5000": 22425,
+          ">5000": 6581
+        }
+      },
+      "Scaffold": {
+        "count": 566877,
+        "quantiles": {
+          "min": 1,
+          "p10": 36,
+          "p25": 66,
+          "p50": 144,
+          "p75": 342,
+          "p90": 732,
+          "p95": 1355,
+          "p99": 129974,
+          "max": 19755664
+        },
+        "bins": {
+          "1": 8,
+          "2-5": 1387,
+          "6-10": 3226,
+          "11-50": 95594,
+          "51-100": 117255,
+          "101-500": 256428,
+          "501-1000": 54626,
+          "1001-5000": 22644,
+          ">5000": 15709
+        }
+      }
+    }
+  },
+  "pair_discovery_highlights": {
+    "strict_contrasting_pairs": 3442,
+    "latex_contrasting_pairs": 4764,
+    "legacy_strict_contrasting_pairs": 3442,
+    "latex_vs_strict_delta": 1322,
+    "latex_vs_strict_delta_reasons": {
+      "good_level_gt10_contigs": 338,
+      "bad_level_gt10_contigs_le10_scaffolds": 45,
+      "bad_level_le10_contigs": 939
+    },
+    "bacterial_contrasting_pairs": 3414,
+    "bacterial_length_parity_passed": 3373,
+    "bacterial_length_parity_excluded": 41,
+    "bacterial_concrete_isolate_passed": 3369,
+    "exp01_pool_ge20_pairs": 2584,
+    "dual_eligible_pairs": 1950,
+    "dual_eligible_genera": 65,
+    "dual_eligible_classes": 13,
+    "dual_eligible_phyla": 9,
+    "selected_cohort_classes": 13,
+    "selected_cohort_phyla": 9,
+    "parity_rank_counts": {
+      "species": 2552,
+      "no rank": 430,
+      "strain": 303,
+      "subspecies": 86,
+      "biotype": 1,
+      "varietas": 1
+    }
+  }
+}

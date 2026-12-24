@@ -1,0 +1,145 @@
+{
+  "generated_utc": "2026-12-24T12:25:11.388456+00:00",
+  "git_commit": "c6807e27c9c6af9dab0902b4028df613e837c2a1",
+  "python_version": "3.11.15",
+  "packages": {
+    "scipy": "1.17.1",
+    "pandas": "2.2.3",
+    "numpy": "1.26.4"
+  },
+  "design": {
+    "n_classes": 13,
+    "conditions": [
+      "REF_01",
+      "REF_05",
+      "REF_10",
+      "REF_15",
+      "REF_20"
+    ],
+    "scaffolders": [
+      "Medusa",
+      "Multi-CSAR",
+      "Ragout"
+    ],
+    "total_scaffolding_jobs": 195,
+    "success_jobs": 195,
+    "sensitivity_cohorts": {
+      "full_13": [
+        "GCA_000158275",
+        "GCA_000724665",
+        "GCA_000934325",
+        "GCA_002370075",
+        "GCA_002844715",
+        "GCA_005316665",
+        "GCA_009156025",
+        "GCA_018499805",
+        "GCA_020819895",
+        "GCA_030342405",
+        "GCA_031101875",
+        "GCA_050359825",
+        "GCA_052976585"
+      ],
+      "no_bfragilis_12_excluded": [
+        "GCA_000724665"
+      ],
+      "no_monomorphs_10_excluded": [
+        "GCA_002844715",
+        "GCA_050359825",
+        "GCA_052976585"
+      ]
+    }
+  },
+  "script": {
+    "path": "scripts/04_statistical_analysis/analyze_exp01_results.py",
+    "bytes": 42441,
+    "mtime_utc": "2026-12-24T12:51:48.358160+00:00",
+    "sha256": "3f0864a76de620668fe90e09ab841ac0eb9963d6fb635017afd14467c3424e49"
+  },
+  "inputs": {
+    "quast_metrics": {
+      "path": "results/03_scaffolding/summary_tables/quast_metrics.tsv",
+      "bytes": 39227,
+      "mtime_utc": "2026-12-24T12:08:03.231883+00:00",
+      "sha256": "d8d576b36c4cd40a74e323d625b8d36d1ef4ef76b5092ab935800181cc074008"
+    },
+    "failure_audit": {
+      "path": "results/03_scaffolding/summary_tables/failure_audit.tsv",
+      "bytes": 92511,
+      "mtime_utc": "2026-12-24T12:08:03.232883+00:00",
+      "sha256": "46ade8acb6302127af7741f13533daacfd0486a699a5c7c19bac9c6bab0e25e3"
+    },
+    "run_provenance": {
+      "path": "results/03_scaffolding/provenance/run_provenance.json",
+      "bytes": 322767,
+      "mtime_utc": "2026-12-24T12:51:53.637279+00:00",
+      "sha256": "aa872d1695cf40a3c4aa9ec6a2204828acbb42f2c9f83515b5f901380ecde36a"
+    },
+    "verified_13_targets": {
+      "path": "results/01_pair_discovery/verified_13_targets.tsv",
+      "bytes": 8055,
+      "mtime_utc": "2026-12-23T17:57:34.885905+00:00",
+      "sha256": "305b9ca9180bceed32d0e26f972935f05efc53a168f377c90503439e18d258d4"
+    },
+    "panel_audit_summary": {
+      "path": "results/02_reference_selection/panel_audit_summary.tsv",
+      "bytes": 3304,
+      "mtime_utc": "2026-12-23T17:58:25.236313+00:00",
+      "sha256": "1d630dcb58908301b205696a1b41fba2fd93bf3558ae5eb299a307f2442f22ab"
+    },
+    "reference_panel_manifest": {
+      "path": "results/02_reference_selection/reference_panel_manifest.tsv",
+      "bytes": 68207,
+      "mtime_utc": "2026-12-23T17:58:25.236313+00:00",
+      "sha256": "dc092617a1b2030ec116d1bfc732e76c8401c7d761d1a62b8ab74de0fd91a6bf"
+    },
+    "supplementary_quast_reports": {
+      "source": "results/03_scaffolding/work/*/*/evaluation/quast/transposed_report.tsv",
+      "file_count": 65,
+      "combined_sha256": "a29546c8f503a1163e73ef57f86086d30cc713cc8bd99c5132dc74b6286efff1"
+    }
+  },
+  "outputs": {
+    "master_benchmark_table": {
+      "path": "results/04_statistical_analysis/master_benchmark_table.tsv",
+      "bytes": 133733,
+      "mtime_utc": "2026-12-24T12:25:11.376713+00:00",
+      "sha256": "6848d9951f948323b55188f7af924f66d62fac5cb15fe2808084d772d3066070"
+    },
+    "condition_tool_summary": {
+      "path": "results/04_statistical_analysis/condition_tool_summary.tsv",
+      "bytes": 23058,
+      "mtime_utc": "2026-12-24T12:25:11.379019+00:00",
+      "sha256": "c0c7c42aaaaee54d69649ed3e6f2bf230ae36822986f29663b35ec9f04485b99"
+    },
+    "friedman_scaling_tests": {
+      "path": "results/04_statistical_analysis/friedman_scaling_tests.tsv",
+      "bytes": 9716,
+      "mtime_utc": "2026-12-24T12:25:11.379630+00:00",
+      "sha256": "332f804c39004d729ec97d9f0b2393f6769b3241245fd07e676d19d683cb83e9"
+    },
+    "wilcoxon_pairwise_tests": {
+      "path": "results/04_statistical_analysis/wilcoxon_pairwise_tests.tsv",
+      "bytes": 32620,
+      "mtime_utc": "2026-12-24T12:25:11.381410+00:00",
+      "sha256": "94811643c3ec7ffadf96e93adf156cb96ecd9fb863675bf767e3a0bb3643bfb2"
+    },
+    "sensitivity_analysis": {
+      "path": "results/04_statistical_analysis/sensitivity_analysis.tsv",
+      "bytes": 30513,
+      "mtime_utc": "2026-12-24T12:25:11.382853+00:00",
+      "sha256": "467d0238f8302aecd646dc2184b6778bcb9a1da8ce3bf27e96fba82a06811409"
+    },
+    "covariate_correlations": {
+      "path": "results/04_statistical_analysis/covariate_correlations.tsv",
+      "bytes": 22805,
+      "mtime_utc": "2026-12-24T12:25:11.383852+00:00",
+      "sha256": "447ac5f54969a2dfe314b09f1d9d39da513ba1fa15a015c1e2eff9f0c37f715c"
+    },
+    "per_class_summary": {
+      "path": "results/04_statistical_analysis/per_class_summary.tsv",
+      "bytes": 6622,
+      "mtime_utc": "2026-12-24T12:25:11.384398+00:00",
+      "sha256": "54d9ed7bc333847ac0534c8bf06af305e4aefe05a1980fd181c0fe4d268d9331"
+    }
+  }
+}

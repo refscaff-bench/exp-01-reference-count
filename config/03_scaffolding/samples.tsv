@@ -1,0 +1,14 @@
+sample_id	group	target_fasta	guides_dir	reference_fasta
+GCA_000934325	Actinomycetes	targets/draft/GCA_000934325.1.fna	references/panels/GCA_000934325	targets/ground_truth/GCA_000934325.3.fna
+GCA_030342405	Bacilli	targets/draft/GCA_030342405.1.fna	references/panels/GCA_030342405	targets/ground_truth/GCA_030342405.2.fna
+GCA_020819895	Clostridia	targets/draft/GCA_020819895.1.fna	references/panels/GCA_020819895	targets/ground_truth/GCA_020819895.2.fna
+GCA_000724665	Bacteroidia	targets/draft/GCA_000724665.1.fna	references/panels/GCA_000724665	targets/ground_truth/GCA_000724665.3.fna
+GCA_031101875	Flavobacteriia	targets/draft/GCA_031101875.1.fna	references/panels/GCA_031101875	targets/ground_truth/GCA_031101875.3.fna
+GCA_005316665	Epsilonproteobacteria	targets/draft/GCA_005316665.1.fna	references/panels/GCA_005316665	targets/ground_truth/GCA_005316665.2.fna
+GCA_002844715	Chlamydiia	targets/draft/GCA_002844715.1.fna	references/panels/GCA_002844715	targets/ground_truth/GCA_002844715.2.fna
+GCA_000158275	Fusobacteriia	targets/draft/GCA_000158275.1.fna	references/panels/GCA_000158275	targets/ground_truth/GCA_000158275.2.fna
+GCA_009156025	Mollicutes	targets/draft/GCA_009156025.1.fna	references/panels/GCA_009156025	targets/ground_truth/GCA_009156025.2.fna
+GCA_052976585	Alphaproteobacteria	targets/draft/GCA_052976585.1.fna	references/panels/GCA_052976585	targets/ground_truth/GCA_052976585.2.fna
+GCA_050359825	Betaproteobacteria	targets/draft/GCA_050359825.1.fna	references/panels/GCA_050359825	targets/ground_truth/GCA_050359825.2.fna
+GCA_018499805	Gammaproteobacteria	targets/draft/GCA_018499805.1.fna	references/panels/GCA_018499805	targets/ground_truth/GCA_018499805.2.fna
+GCA_002370075	Leptospiria	targets/draft/GCA_002370075.1.fna	references/panels/GCA_002370075	targets/ground_truth/GCA_002370075.2.fna
